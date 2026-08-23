@@ -2,7 +2,7 @@
 
 > Give it a topic, audience, and tone, and get a structured blog post outline you can copy as markdown.
 
-**[Live demo](https://su-blogoutline.vercel.app)**
+**[Live demo](https://blogoutline-mlx.vercel.app)**
 
 Drafting is easier once the skeleton exists. This tool takes a topic plus an optional target audience, a tone, and a section count, then asks Llama 3.3 on Groq — in JSON mode — for a complete outline. What comes back is three alternative titles, an opening hook paragraph, the requested number of H2 sections each with H3 subsections and bullet points beneath them, and a closing summary paragraph.
 
@@ -32,4 +32,4 @@ Requires `GROQ_API_KEY` in `.env.local` (see `.env.example`).
 
 ---
 
-Part of a series of 91 small web apps. [Browse them all](https://su-slopmachine.vercel.app).
+Part of a series of 91 small web apps. [Browse them all](https://lorenzoylosada.vercel.app).
