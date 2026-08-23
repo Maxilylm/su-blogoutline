@@ -27,7 +27,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} antialiased`}
     >
-      <body className="bg-zinc-950 text-zinc-100 min-h-screen">{children}        <script src="https://78slopads.vercel.app/api/promo.js" defer></script>
+      <body className="bg-zinc-950 text-zinc-100 min-h-screen">{children}        <script src="https://su-slopads.vercel.app/api/promo.js" defer></script>
       </body>
     </html>
   );
