@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Blog Outline Generator
 
-## Getting Started
+> Give it a topic, audience, and tone, and get a structured blog post outline you can copy as markdown.
 
-First, run the development server:
+**[Live demo](https://su-blogoutline.vercel.app)**
+
+Drafting is easier once the skeleton exists. This tool takes a topic plus an optional target audience, a tone, and a section count, then asks Llama 3.3 on Groq — in JSON mode — for a complete outline. What comes back is three alternative titles, an opening hook paragraph, the requested number of H2 sections each with H3 subsections and bullet points beneath them, and a closing summary paragraph.
+
+## Features
+
+- Four inputs: topic, target audience, tone, and number of main sections
+- Tone selector with professional, casual, academic, and conversational options
+- Returns three alternative title options for the same topic
+- Full hierarchy — intro hook, H2 sections, H3 subsections with 2–4 bullets each, and a conclusion
+- Copies the entire outline as formatted markdown with real heading levels
+- JSON-mode response so the nested structure parses reliably
+
+## Stack
+
+- Next.js 16 (App Router) with React 19 and TypeScript
+- Tailwind CSS v4
+- `groq-sdk` — Groq API with `llama-3.3-70b-versatile`, `response_format: json_object`
+
+## Running locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Requires `GROQ_API_KEY` in `.env.local` (see `.env.example`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Part of a series of 91 small web apps. [Browse them all](https://su-slopmachine.vercel.app).
